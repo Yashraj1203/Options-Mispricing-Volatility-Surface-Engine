@@ -1,11 +1,14 @@
 
 # Options Mispricing & Volatility Surface Engine
 
-## Creator/Dev
-## Yashraj1203
 
 ## About This Project
 This project is a modular Python engine for detecting option mispricing using the Black-Scholes model, visualizing volatility surfaces, and ranking arbitrage opportunities. It is designed for quantitative finance analysis and visualization.
+
+
+## Creator/Dev
+## Yashraj1203
+
 
 ## Features
 - Data input via CSV or yfinance
